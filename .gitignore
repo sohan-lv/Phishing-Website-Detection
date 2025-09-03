@@ -1,0 +1,42 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Hidden system files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment variables
+.env
+
+# Dataset files
+*.csv
+*.tsv
+*.xlsx
+*.json
+
+# Model outputs
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# IDE/project config
+.vscode/
+.idea/
+
+
